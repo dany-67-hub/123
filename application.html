@@ -1,0 +1,117 @@
+<!DOCTYPE html>git remote set-url origin
+<html lang="en">
+  <link rel="stylesheet" href="style.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Учебная заявка - Пазин Даниил</title>
+  </head>
+  <body>
+    <header>
+      <p>Учебный сайт студента ИС-2к-25</p>
+      <nav aria-label="Главное меню">
+        <ul>
+          <li><a href="index.html">Обо мне</a></li>
+          <li><a href="hobby.html">Мои увлечения</a></li>
+          <li><a href="college.html">Мой колледж</a></li>
+          <li><a href="schedule.html">Расписание</a></li>
+          <li><a href="application.html">Заявка</a></li>
+          <li><a href="club.html">Клуб</a></li>
+          <li><a href="flex-lab.html">Flex</a></li>
+          <li><a href="grid-lab.html">CSS Grid</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1>Заявка на учебный кружок</h1>
+      <p>
+        Это учебная форма. Вводите вымышленные данные. Заявка не сохраняется и
+        не поступает организатору». После абзаца добавьте форму
+      </p>
+      <form action="application.html" method="get">
+        <p>
+          <label for="student">Учебное имя</label>
+          <input
+            id="student"
+            name="student"
+            type="text"
+            minlength="2"
+            required
+          />
+        </p>
+        <p>
+          <label for="email">Учебная почта</label>
+          <input
+            type="email"
+            name="email"
+            id="email"
+            placeholder="student@example.com"
+            required
+          />
+        </p>
+        <p>
+          <label for="phone">Телефон из 11 цифр</label>
+          <input
+            type="tell"
+            name="phone"
+            id="phone"
+            pattern="[0-9]{11}"
+            value="7"
+            required
+            aria-describedby="phone-help"
+          />
+          <small id="phone-help">Без пробелов и знака плюс</small>
+        </p>
+        <p>
+          <label for="date">Желаемая дата занятия</label>
+          <input name="date" type="date" id="date" required />
+        </p>
+
+        <fieldset>
+          <legend>Формат занятий</legend>
+          <p>
+            <input
+              id="offline"
+              type="radio"
+              name="format"
+              value="offline"
+              required
+            />
+            <label for="offline">В колледже</label>
+          </p>
+          <p>
+            <input id="online" type="radio" name="format" value="online" />
+            <label for="online">Дистанционно</label>
+          </p>
+        </fieldset>
+        <p>
+          <label for="topic">Направление</label>
+          <select name="topic" id="topic" required>
+            <option value="">Выберите направление</option>
+            <option value="html">HTML</option>
+            <option value="git">Git</option>
+            <option value="Adobe">Adobe Photoshop</option>
+          </select>
+        </p>
+        <p>
+          <input type="checkbox" name="reminder" id="reminder" value="yes" />
+          <label for="reminder">Добавить учебное напоминание</label>
+        </p>
+
+        <p>
+          <label for="comment">Чему хотите научиться</label>
+          <textarea
+            name="comment"
+            id="comment"
+            rows="4"
+            maxlength="300"
+            required
+          ></textarea>
+        </p>
+        <button type="submit">Отправить учебный пример</button>
+        <button type="reset">Сбросить поля</button>
+      </form>
+    </main>
+  </body>
+</html>

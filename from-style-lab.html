@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header class="site-header">
+      <nav class="main-nav" aria-label="Главное меню">
+        <ul>
+          <li><a href="index.html">Обо мне</a></li>
+          <li><a href="flex-lab.html">Flex</a></li>
+          <li><a href="grid-lab.html">CSS Grid</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="position-lab.html">Позиционирование</a></li>
+          <li><a href="responsive-lab.html">Адаптация</a></li>
+        </ul>
+      </nav>
+    </header>    
+
+    <main class="page-container">
+        <h1>Заявка на учебный тньенсив</h1>
+        <p id="form-help">Поля со звездочкой обязательны.</p>
+
+        <form class="study-form" action="#" method="post" aria-describedby="form-help">
+            <div class="form-grid">
+                <div class="form-field">
+                    <label for="student-name">Имя и фамилия*</label>
+                    <input type="text" name="student-name" id="student-name" required autocomplete="name">
+                </div>
+
+                <div>
+                    <label for="student-email">Электронная почта*</label>
+                    <input type="email" name="student-email" id="student-email">
+                    <small>Пример: student@example.ru</small>
+                </div>
+
+                <div class="form-field form-field--wide">
+                    <label for="course">Направление*</label>
+                    <select name="course" id="course" required>
+                        <option value="">Выберите направление</option>
+                        <option value="html">HTML и CSS</option>
+                        <option value="git">Git и Github</option>
+                        <option value="project">Учебный проект</option>
+                    </select>
+                </div>
+
+                <fieldset class="form-field form-field-wide">
+                    <legend>Формат участия</legend>
+                    <label for="choice"><input type="radio" name="format" value="class" checked>В аудитории</label>
+                    <label for="choice"><input type="radio" name="format" value="online">Онлайн</label>
+                </fieldset>
+                
+                <div>
+                    <label for="comment">Комментарий</label>
+                    <textarea name="comment" id="comment" rows="5" maxlength="500"></textarea>
+                </div>
+            </div>
+
+            <label class="choice agreement">
+                <input type="checkbox" name="agreement" required>
+                Я проверил введенные данные*
+            </label>
+
+            <div class="form-actions">
+                <button type="submit">Отправить заявку</button>
+                <button type="reset">Очистить</button>
+            </div>
+        </form>
+    </main>
+
+    <footer class="page-footer"><p>Учебная практика УП.09</p></footer>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <link rel="stylesheet" href="style.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Расписание - Пазин Ильин</title>
+  </head>
+  <body>
+    <header>
+      <p>Учебный сайт студента ИС-2к-25</p>
+      <nav aria-label="Главное меню">
+        <ul>
+          <li><a href="index.html">Обо мне</a></li>
+          <li><a href="hobby.html">Мои увлечения</a></li>
+          <li><a href="college.html">Мой колледж</a></li>
+          <li><a href="schedule.html">Расписание</a></li>
+          <li><a href="application.html">Заявка</a></li>
+          <li><a href="club.html">Клуб</a></li>
+          <li><a href="flex-lab.html">Flex</a></li>
+          <li><a href="grid-lab.html">CSS Grid</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Моё учебное расписание</h1>
+      <p>Учебный пример, не официальное расписание группы</p>
+
+      <table>
+        <caption>
+          Занятия на два учебных дня
+        </caption>
+        <thead>
+          <tr>
+            <th scope="col">День</th>
+            <th scope="col">Пара</th>
+            <th scope="col">Занятие</th>
+            <th scope="col">Кабинет</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <th rowspan="3" scope="rowgroup">Понедельник</th>
+            <td>1</td>
+            <td>Учебная практика</td>
+            <td>403</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Физра</td>
+            <td>201</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Англиский язык</td>
+            <td>304</td>
+          </tr>
+        </tbody>
+
+        <tbody>
+          <tr>
+            <th rowspan="3" scope="rowgroup">Вторник</th>
+            <td>1</td>
+            <td>Учебная практика</td>
+            <td>403</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Истроия</td>
+            <td>228</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>МДК</td>
+            <td>401</td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr>
+            <th colspan="3" scope="rowgroup">Всего пар</th>
+            <td>6</td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+    <h2>Как читать расписание</h2>
+    <p>Сверху вниз. Все написанно</p>
+  </body>
+</html>

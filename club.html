@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <link rel="stylesheet" href="style.css">
+  <article class="card"></article>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Литературный клуб</title>
+</head>
+<body>
+
+    <header>
+        <p>Учебный сайт студента ИС-2к-25</p>
+        <nav aria-label="Главное меню">
+          <ul>
+            <li><a href="index.html">Обо мне</a></li>
+            <li><a href="hobby.html">Мои увлечения</a></li>
+            <li><a href="college.html">Мой колледж</a></li>
+            <li><a href="schedule.html">Расписание</a></li>
+            <li><a href="application.html">Заявка</a></li>
+            <li><a href="club.html">Клуб</a></li>
+            <li><a href="flex-lab.html">Flex</a></li>
+            <li><a href="grid-lab.html">CSS Grid</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+          </ul>
+        </nav>
+      </header>
+
+    <main>
+        <h1>Литературный клуб</h1>
+        <section>
+            <h2>Это литературный здесь мы делимся впечатлениями, о прочитанном</h2>
+            <article><h2>Новость клуба</h2></article>
+            <p>В понедельник пройдет еженедельная встреча клуба, обсудим книгу Э.М Ремарка "На западном фронте без перемен"<p>
+
+                <table>
+                    <caption>Таблица встеч клуба</caption>
+                    <thead>
+                        <tr>
+                          <th scope="col">День</th>
+                          <th scope="col">Кабинет</th>
+                          <th scope="col">Тема</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <th rowspan="1" scope="row">Пн</th>
+                          <td>200</td>
+                          <td>Э.М Ремарк</td>
+                        </tr>
+                      </tbody>
+                </table>
+                <p>данные вымышленные и не сохраняются</p>
+                <form action="club.html" method="get">
+                    <p>
+                      <label for="student">Ваше имя</label>
+                      <input
+                        id="student"
+                        name="student"
+                        type="text"
+                        minlength="3"
+                        required
+                      />
+                    </p>
+
+                    <p>
+                        <label for="topic">Вы придете на встречу?</label>
+                        <select name="topic" id="topic" required>
+                          <option value="">Выберите вариант</option>
+                          <option value="yes">Да</option>
+                          <option value="no">Нет</option>
+                        </select>
+                    </p>
+                    <button type="submit">Отправить учебный пример</button>
+                </form>
+            </section>
+    </main>
+
+      <footer>
+        <p>Автор: Пазин Ильин. Учебная практика УП.09.</p>
+      </footer>
+</body>
+</html>
